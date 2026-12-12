@@ -57,6 +57,7 @@ jaydenha.uk
 poast.org
 nitter.space
 nitter.gq
+perennialte.ch
 # XCancel, Teapawt & Multi-Service Root Domains
 xcancel.com
 xxcancel.com
