@@ -1,1 +1,47 @@
+# unblock
+
+banners.lidlplus.com
+statistic.content.ipm-klca.kaspersky.com
+wurfl.io
+ryuugames.com
+
+# doh unblock
+
+# adguard-dns.com
+# d.adguard-dns.com
+# dns.adguard-dns.com
+# family.adguard-dns.com
+# unfiltered.adguard-dns.com
+# alpha-dns.quad9.net
+# dns-nosec.quad9.net
+# dns.quad9.net
+# dns9.quad9.net
+# dns10.quad9.net
+# dns11.quad9.net
+# dns12.quad9.net
+# dns13.quad9.net
+# rpz-public-resolver1.rrdns.pch.net
+
+# tld unblock
+
+8kun.top
+dijaspora.shop
+sellfy.store
+www.mchose.store
+gamebounty.world
+pawchive.pw
+catbox.moe
+trace.moe
+archived.moe
+rutracker.cc
+joyreactor.cc
+airmail.cc
+firemail.cc
+postimg.cc
+wallhaven.cc
+mydaddy.cc
+bigcdn.cc
+archive.today
+chaldea.center
+stalker-map.online
 
