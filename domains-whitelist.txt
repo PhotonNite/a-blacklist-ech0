@@ -22,7 +22,7 @@ ryuugames.com
 # dns13.quad9.net
 # rpz-public-resolver1.rrdns.pch.net
 
-# tld unblock
+# tlds unblock
 
 8kun.top
 dijaspora.shop
