@@ -1,1 +1,29 @@
+# unblock
+108.181.20.35 #catbox                           
 
+# doh unblock
+
+# 94.140.14.14        # dns.adguard-dns.com, dns.adguard.com
+# 94.140.14.15        # dns-family.adguard.com, family.adguard-dns.com
+# 94.140.14.49        # d.adguard-dns.com
+# 94.140.14.59        # d.adguard-dns.com
+# 94.140.14.140       # dns-unfiltered.adguard.com, unfiltered.adguard-dns.com
+# 94.140.14.141       # dns-unfiltered.adguard.com, unfiltered.adguard-dns.com
+# 94.140.15.15        # dns.adguard-dns.com, dns.adguard.com
+# 94.140.15.16        # dns-family.adguard.com, family.adguard-dns.com
+# 172.67.147.178      # adguard-dns.com
+# 104.21.95.199       # adguard-dns.com
+# 9.9.9.9             # dns.quad9.net, dns9.quad9.net
+# 9.9.9.10            # dns-nosec.quad9.net, dns10.quad9.net
+# 9.9.9.11            # dns11.quad9.net
+# 9.9.9.12            # dns12.quad9.net
+# 9.9.9.13            # dns13.quad9.net
+# 149.112.112.9       # dns9.quad9.net
+# 149.112.112.10      # dns10.quad9.net
+# 149.112.112.11      # dns11.quad9.net
+# 149.112.112.12      # dns12.quad9.net
+# 149.112.112.13      # dns13.quad9.net
+# 149.112.112.112     # dns.quad9.net, rpz-public-resolver1.rrdns.pch.net
+# 149.112.149.112     # alpha-dns.quad9.net
+104.21.16.1 #comix
+104.21.32.1 #comix
